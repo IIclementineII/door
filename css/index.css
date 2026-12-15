@@ -1,4 +1,4 @@
-body{margin:0;font-family:Helvetica,Arial,sans-serif;font-weight:100;overflow:hidden}
+body{margin:0;font-family:"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",Helvetica,Arial,sans-serif;font-weight:100;overflow:hidden}
 canvas{float:left;margin-right:20px}
 #whole_container{position:absolute;width:100%;height:100%;top:0;transition:top 1s ease-in-out}
 #screen_one,#screen_two,#screen_three{width:100%;height:100%;position:relative}
@@ -6,30 +6,22 @@ canvas{float:left;margin-right:20px}
 #screen_two{background:radial-gradient(ellipse at 50% 42%,#55506b 0%,#302d45 55%,#171827 100%)}
 #screen_three{background:radial-gradient(ellipse at 50% 0%,#fff9fb 0%,#f8e8f0 55%,#eedbe7 100%);color:#3e3040}
 #canvas_container{width:940px;height:380px;position:absolute;margin:auto;inset:0;background:url(levels_bg.png) no-repeat;filter:drop-shadow(0 24px 30px rgba(0,0,0,.32))}
-#valentines_text,#rewind_text,#replay_text{display:none;position:absolute;bottom:0;width:100%;height:50px;color:#fff;font-size:30px;text-align:center;text-shadow:0 2px 12px rgba(0,0,0,.35);transition:letter-spacing 5s ease-out}
+#valentines_text,#rewind_text,#replay_text{display:none;position:absolute;bottom:0;width:100%;height:auto;min-height:50px;color:#fff;font-size:30px;text-align:center;text-shadow:0 2px 12px rgba(0,0,0,.35);transition:letter-spacing 5s ease-out}
 #rewind_text,#replay_text{color:#f3d9eb;letter-spacing:2px}
 #end_container{box-sizing:border-box;width:min(800px,calc(100% - 48px));height:auto;max-height:calc(100% - 40px);overflow-y:auto;margin:auto;position:absolute;inset:0;font-size:22px;text-align:center;padding:36px 52px;background:rgba(255,255,255,.78);border:1px solid rgba(255,255,255,.9);border-radius:24px;box-shadow:0 24px 70px rgba(91,47,76,.14);backdrop-filter:blur(8px)}
 #end_container>span{line-height:1.45}
 #end_container>span:first-child{display:block!important;font-size:clamp(25px,4vw,38px)!important;font-weight:600;color:#553b54;margin-bottom:20px}
-input#your_message,input#your_link{box-sizing:border-box;display:block;width:100%;border-radius:12px;padding:13px 16px;font-family:Helvetica,Arial,sans-serif;text-align:center;outline:none;transition:border-color .2s,box-shadow .2s,background .2s}
+input#your_message,input#your_link{box-sizing:border-box;display:block;width:100%;border-radius:12px;padding:13px 16px;font-family:"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",Helvetica,Arial,sans-serif;text-align:center;outline:none;transition:border-color .2s,box-shadow .2s,background .2s}
 input#your_message{font-size:24px;border:1px solid #e2cbd9;margin:12px 0 30px;background:#fff;color:#553b54}
 input#your_message:focus{border-color:#c46b9a;box-shadow:0 0 0 4px rgba(196,107,154,.14)}
 input#your_link{font-size:15px;border:1px solid #e6d8e1;background:#f6eff4;margin:8px 0 28px;color:#765f73}
-#share{width:max-content;max-width:100%;margin:12px auto 28px;height:50px;display:flex;gap:9px}
-#share>div{flex:0 0 50px;width:50px;height:50px;margin:0;opacity:.72;position:relative;cursor:pointer;border-radius:14px;background-color:#f5e9f0;background-position:center;background-repeat:no-repeat;box-shadow:0 3px 10px rgba(81,49,72,.08);transition:transform .18s,opacity .18s,box-shadow .18s}
-#share>div:hover{opacity:1;transform:translateY(-4px);box-shadow:0 8px 18px rgba(81,49,72,.16)}
-#share_facebook{background-image:url(../icons/facebook.png)}#share_twitter{background-image:url(../icons/twitter.png)}#share_plus{background-image:url(../icons/plus.png)}#share_tumblr{background-image:url(../icons/tumblr.png)}#share_reddit{background-image:url(../icons/reddit.png)}#share_stumbleupon{background-image:url(../icons/stumbleupon.png)}
-#support{box-sizing:border-box;font-size:22px;color:#fff;background:linear-gradient(135deg,#dc719e,#be5489);padding:12px 24px;width:min(320px,100%);border-radius:999px;margin:14px auto;cursor:pointer;position:relative;text-decoration:none;box-shadow:0 8px 20px rgba(190,84,137,.22);transition:transform .18s,box-shadow .18s}
-#support:hover{background:linear-gradient(135deg,#e480aa,#cc6297);transform:translateY(-3px);box-shadow:0 12px 24px rgba(190,84,137,.28)}
 #bottom{font-size:14px;position:absolute;bottom:14px;right:18px;color:#9e8799}#bottom a{color:#9e8799;text-decoration:none}#bottom a:hover{color:#b64f83}
 #loading{position:fixed;inset:0;background:#252337;color:#fff;font-size:24px;letter-spacing:5px;text-align:center;z-index:1}#loading>div{position:absolute;margin:auto;inset:0;width:100%;height:50px}
-@media(max-width:700px){#canvas_container{transform:scale(.76);transform-origin:center}#end_container{width:calc(100% - 24px);max-height:calc(100% - 24px);padding:24px 18px;border-radius:18px;font-size:18px}input#your_message{font-size:19px;margin-bottom:20px}#share{gap:5px;transform:scale(.88)}#bottom{font-size:11px;bottom:6px;right:8px}}
-@media(max-width:420px){#canvas_container{transform:scale(.56)}#share{transform:scale(.74)}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important}}
 
 /* Typography: a consistent, readable hierarchy */
-body,#end_container,input#your_message,input#your_link,#support,#bottom{
-	font-family: "Avenir Next", Avenir, "Segoe UI", Helvetica, Arial, sans-serif;
+body,#end_container,input#your_message,input#your_link,#bottom{
+	font-family: "Avenir Next", Avenir, "Segoe UI", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", Helvetica, Arial, sans-serif;
 	font-weight: 400;
 	font-kerning: normal;
 	-webkit-font-smoothing: antialiased;
@@ -38,7 +30,9 @@ body,#end_container,input#your_message,input#your_link,#support,#bottom{
 #end_container>span:first-child{font-weight:650;line-height:1.2;letter-spacing:-.025em}
 input#your_message{font-size:21px;font-weight:400;letter-spacing:.01em;line-height:1.4}
 input#your_link{font-size:14px;font-weight:400;letter-spacing:.015em;line-height:1.5}
-#support{font-size:18px;font-weight:600;letter-spacing:.015em}
 #bottom{font-size:13px;letter-spacing:.01em}
-#valentines_text,#rewind_text,#replay_text{font-family:"Avenir Next",Avenir,"Segoe UI",Helvetica,Arial,sans-serif;font-weight:500;letter-spacing:.01em}
-@media(max-width:700px){#end_container{font-size:16px}input#your_message{font-size:18px}}
+#valentines_text,#rewind_text,#replay_text{font-family:"Avenir Next",Avenir,"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",Helvetica,Arial,sans-serif;font-weight:500;letter-spacing:.01em}
+#valentines_text{box-sizing:border-box;padding:0 24px;line-height:1.4;overflow-wrap:anywhere;word-break:break-word}
+
+
+
