@@ -26,3 +26,19 @@ input#your_link{font-size:15px;border:1px solid #e6d8e1;background:#f6eff4;margi
 @media(max-width:700px){#canvas_container{transform:scale(.76);transform-origin:center}#end_container{width:calc(100% - 24px);max-height:calc(100% - 24px);padding:24px 18px;border-radius:18px;font-size:18px}input#your_message{font-size:19px;margin-bottom:20px}#share{gap:5px;transform:scale(.88)}#bottom{font-size:11px;bottom:6px;right:8px}}
 @media(max-width:420px){#canvas_container{transform:scale(.56)}#share{transform:scale(.74)}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important}}
+
+/* Typography: a consistent, readable hierarchy */
+body,#end_container,input#your_message,input#your_link,#support,#bottom{
+	font-family: "Avenir Next", Avenir, "Segoe UI", Helvetica, Arial, sans-serif;
+	font-weight: 400;
+	font-kerning: normal;
+	-webkit-font-smoothing: antialiased;
+}
+#end_container{font-size:18px;line-height:1.6;letter-spacing:.01em}
+#end_container>span:first-child{font-weight:650;line-height:1.2;letter-spacing:-.025em}
+input#your_message{font-size:21px;font-weight:400;letter-spacing:.01em;line-height:1.4}
+input#your_link{font-size:14px;font-weight:400;letter-spacing:.015em;line-height:1.5}
+#support{font-size:18px;font-weight:600;letter-spacing:.015em}
+#bottom{font-size:13px;letter-spacing:.01em}
+#valentines_text,#rewind_text,#replay_text{font-family:"Avenir Next",Avenir,"Segoe UI",Helvetica,Arial,sans-serif;font-weight:500;letter-spacing:.01em}
+@media(max-width:700px){#end_container{font-size:16px}input#your_message{font-size:18px}}
